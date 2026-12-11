@@ -1,4 +1,4 @@
 # Recipe Book
 
 ## Recipes
-- (none yet)
+- [Borscht](recipes/borscht.md)
